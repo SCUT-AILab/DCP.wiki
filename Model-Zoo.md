@@ -1,6 +1,6 @@
 # DCP Model Zoo
 
-## 1. Model on CIFAR-10
+## 1. Models on CIFAR-10
 
 | Model                | Top-1 Error |
 | -------------------- | ----------- | 
@@ -8,7 +8,7 @@
 | [resnet-56-pruned0.5](https://github.com/SCUT-AILab/DCP/releases/download/0.1/resnet_56_pruned0.5.pth)  | 6.47  | 
 | [vgg-19-pruned0.3](https://github.com/SCUT-AILab/DCP/releases/download/0.1/vgg_pruned0.3.pth)           | 5.80  | 
 
-## 2. Model on ILSVRC-12
+## 2. Models on ILSVRC-12
 
 | Model                   | Top-1 Error | Top-5 Error |
 | ----------------------- | ----------- | ----------- |
