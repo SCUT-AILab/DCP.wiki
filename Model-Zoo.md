@@ -5,8 +5,9 @@
 | Model                | Top-1 Error |
 | -------------------- | ----------- | 
 | [resnet-56-pretrained](https://github.com/SCUT-AILab/DCP/releases/download/0.1.2/resnet56_pretrained.pth) | 6.26  | 
-| [resnet-56-pruned0.5](https://github.com/SCUT-AILab/DCP/releases/download/0.1/resnet_56_pruned0.5.pth)  | 6.47  | 
-| [vgg-19-pruned0.3](https://github.com/SCUT-AILab/DCP/releases/download/0.1/vgg_pruned0.3.pth)           | 5.80  | 
+| [vgg-19-pretrained](https://github.com/SCUT-AILab/DCP/releases/download/0.1.2/vgg_pretrained.pth)         | 6.02 |
+| [resnet-56-pruned0.5](https://github.com/SCUT-AILab/DCP/releases/download/0.1/resnet_56_pruned0.5.pth)    | 6.47  | 
+| [vgg-19-pruned0.3](https://github.com/SCUT-AILab/DCP/releases/download/0.1/vgg_pruned0.3.pth)             | 5.80  | 
 
 ## 2. Models on ILSVRC-12
 
